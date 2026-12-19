@@ -1,5 +1,8 @@
 # SMB Website Defect, SSL & Redesign Urgency Auditor (Web Agencies & B2B Lead Gen)
 
+> **Live Free Instant Website Grader: https://stylefuse.top/audit/** · [All 6 Commercial Kits](https://stylefuse.top/store/) · [Live x402 / MCP API](https://stylefuse.top/x402/health)
+
+
 > **Zero-dependency Python 3.10+ auditor** built for web design agencies, local SEO freelancers, and AI SDRs. Inspect any local business website (HVAC, dental, roofing, auto repair, law, restaurants) and automatically score its **redesign urgency (`0–100`)** with concrete proof points.
 
 ## What It Detects Automatically
